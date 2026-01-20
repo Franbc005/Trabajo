@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(88, 2, 128);
+     h1 {
+        color: rgb(105, 223, 125);
+    }
+    h2{
+        color: rgb(90, 172, 197);
+    }
+     p{
+        color:rgb(48, 41, 151)
+     }
+
+} 
+body{
+    h1 {
+  text-align: center;
+}
+h3{
+    text-align: center;
+}
+pre{
+    color: rgb(106, 241, 117);
+}
+}
+body{
+    text-align: center;
+}
